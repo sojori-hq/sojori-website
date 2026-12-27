@@ -63,6 +63,7 @@ export const routing = defineRouting({
     '/orchestration': '/orchestration',
     '/plateforme': '/plateforme',
     '/etablissements': '/etablissements',
+    '/labs': '/labs',
     '/mcp': '/mcp',
     '/preparer': '/preparer',
     '/terms': '/terms',

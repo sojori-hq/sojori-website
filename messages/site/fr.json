@@ -126,7 +126,8 @@
     }
   },
   "footer": {
-    "tagline": "Logiciel hôtelier · PMS, caisse restaurant, agents IA"
+    "tagline": "Logiciel hôtelier · PMS, caisse restaurant, agents IA",
+    "labs": "Sojori Labs"
   },
   "commun": {
     "demander": "Demander une démo privée",
@@ -1884,6 +1885,264 @@
       "email": "votre e-mail",
       "tel": "votre téléphone",
       "signe": "Trente minutes, en tête-à-tête, sur un séjour type de votre établissement."
+    }
+  },
+  "labs": {
+    "meta": {
+      "title": "Sojori Labs — vous l’avez rêvé, Sojori le fait",
+      "description": "From customer request to code factory : un hôtel décrit ce qui fait perdre du temps à son équipe, Sojori livre l’outil en quelques jours. Plus de 20 fonctions déjà livrées pour un hôtel 5 étoiles de Marrakech."
+    },
+    "surtitre": "Sojori Labs · From customer request to code factory",
+    "titre": "Vous l’avez rêvé, Sojori le fait.",
+    "texte": "Une tâche fait perdre du temps à votre équipe ? Décrivez-la. Votre demande entre dans notre chaîne de fabrication et l’outil en sort en quelques jours, branché sur vos données Sojori. Il devient ensuite une brique que d’autres hôtels activent à leur tour.",
+    "cta": "Décrire ma tâche",
+    "ticket": {
+      "titre": "Une vraie demande",
+      "client": "Un hôtel 5 étoiles de Marrakech",
+      "demandeLib": "Demandé · 23/12, 21 h 58",
+      "demande": "« Le départ tardif doit être proposé dans WhatsApp, aux prix de l’hôtel, et confirmé en un message. »",
+      "livreLib": "En service · 24/12, 2 h 48",
+      "delaiLib": "Délai",
+      "delai": "5 heures"
+    },
+    "chaine": {
+      "surtitre": "Notre chaîne de fabrication",
+      "titre": "La demande entre, l’outil livré sort",
+      "etapes": [
+        {
+          "t": "La demande",
+          "d": "Vous décrivez la tâche en quelques lignes, sur cette page ou directement dans Studio."
+        },
+        {
+          "t": "Le brief",
+          "d": "Le problème, qui utilise l’outil, les données lues, le résultat attendu. Vous validez le périmètre."
+        },
+        {
+          "t": "Le code",
+          "d": "Notre équipe et nos agents construisent, testent et relisent, sur vos vraies données."
+        },
+        {
+          "t": "En service",
+          "d": "L’outil arrive dans votre espace en quelques jours, puis rejoint le catalogue des autres hôtels."
+        }
+      ]
+    },
+    "preuve": {
+      "surtitre": "La preuve",
+      "titre": "Un hôtel 5 étoiles de Marrakech a demandé. Sojori a livré.",
+      "texte": "Depuis le début de notre collaboration, en décembre 2026 : plus de 20 fonctions demandées par l’hôtel, toutes déjà intégrées à Sojori. Deux exemples, de la demande à la mise en service.",
+      "demandeLib": "La demande",
+      "integre": "Déjà intégré à Sojori",
+      "liste": [
+        {
+          "titre": "Le départ tardif aux prix de l’hôtel",
+          "demande": "Proposer le départ tardif dans WhatsApp, aux tarifs de l’hôtel, payable et confirmé en un message.",
+          "delai": "5 heures",
+          "detail": "Demandé à 21 h 58, en service à 2 h 48."
+        },
+        {
+          "titre": "L’entrée du club",
+          "demande": "Les anciens clients entrent au club avec leur WhatsApp, sous la marque Sojori.",
+          "delai": "1 jour",
+          "detail": "Décidée le 26 décembre, livrée le 27."
+        }
+      ],
+      "fonctionsTitre": "24 fonctions déjà intégrées à Sojori",
+      "fonctions": [
+        {
+          "titre": "Départ tardif payant",
+          "texte": "Proposé dans WhatsApp, payé et confirmé en un message."
+        },
+        {
+          "titre": "Heure d’arrivée",
+          "texte": "Le voyageur choisit son heure, créneau payant compris ; la réception est avisée."
+        },
+        {
+          "titre": "Enregistrement en ligne",
+          "texte": "Pièces et signature avant l’arrivée, rappels à J-2 et J-1."
+        },
+        {
+          "titre": "Taxe de séjour par lien",
+          "texte": "Payée depuis WhatsApp, l’app voyageur ou l’assistante."
+        },
+        {
+          "titre": "Modifier ou annuler son séjour",
+          "texte": "Depuis WhatsApp, selon les conditions de la réservation."
+        },
+        {
+          "titre": "Tables des restaurants du groupe",
+          "texte": "Une table réservée dans chaque restaurant, depuis le séjour."
+        },
+        {
+          "titre": "Entrée du club",
+          "texte": "Les anciens clients entrent avec leur WhatsApp."
+        },
+        {
+          "titre": "Plan de salle du club",
+          "texte": "Réservation par table et tarifs du soir."
+        },
+        {
+          "titre": "Room service",
+          "texte": "La commande part en cuisine, avec allergies, payée ou portée sur la note."
+        },
+        {
+          "titre": "App voyageur",
+          "texte": "Tout le séjour : arrivée, réservations, messagerie, reçus, guide."
+        },
+        {
+          "titre": "Visiter Marrakech",
+          "texte": "Lieux, parcours audio et excursions dans l’app voyageur."
+        },
+        {
+          "titre": "Assistante au téléphone",
+          "texte": "Zina répond aux appels, donne un devis et passe la main à l’équipe."
+        },
+        {
+          "titre": "Réponses tirées de la F&Q",
+          "texte": "L’assistante lit les informations de l’hôtel avant de solliciter l’équipe."
+        },
+        {
+          "titre": "E-mails Booking",
+          "texte": "Une réponse proposée à valider, et le voyageur orienté vers WhatsApp."
+        },
+        {
+          "titre": "Hôtel réservé aux adultes",
+          "texte": "Un enfant annoncé : réponse prête à valider et tâche pour la réception."
+        },
+        {
+          "titre": "Une boîte pour le groupe",
+          "texte": "Les e-mails des deux hôtels réunis dans une seule boîte."
+        },
+        {
+          "titre": "Partenaires partagés",
+          "texte": "Les partenaires d’un hôtel vendus aussi par l’autre hôtel du groupe."
+        },
+        {
+          "titre": "App staff",
+          "texte": "Suivre et gérer les absences du staff de l’hôtel, avec le planning et les tâches de chacun, dans sa langue, darija comprise."
+        },
+        {
+          "titre": "Tri des demandes",
+          "texte": "Chaque demande reçue sur WhatsApp confiée au bon service, avec son suivi."
+        },
+        {
+          "titre": "Ménage par étage",
+          "texte": "Les femmes de chambre affectées par étage, l’équipe dimensionnée par chambre."
+        },
+        {
+          "titre": "Escalade des appels",
+          "texte": "Une carte pour accepter, refuser ou transférer, avec le nom de qui a pris."
+        },
+        {
+          "titre": "Marketing du groupe",
+          "texte": "Les résultats des campagnes par établissement, chaque matin pour la direction."
+        },
+        {
+          "titre": "Pilotage de la direction",
+          "texte": "Quatre onglets de direction et une synthèse quotidienne."
+        },
+        {
+          "titre": "Rapports et exports",
+          "texte": "PDF, Excel et CSV, envoyés par e-mail à l’heure choisie."
+        }
+      ]
+    },
+    "exemples": {
+      "surtitre": "Et pour votre hôtel",
+      "titre": "Ce que vous pouvez demander",
+      "avant": "Aujourd’hui",
+      "apres": "Avec l’outil",
+      "liste": [
+        {
+          "titre": "Relances",
+          "texte": "Relancer chaque voyageur dont la fiche de police attend encore sa pièce d’identité, la veille de l’arrivée.",
+          "avant": "La réception appelle les voyageurs un par un.",
+          "apres": "Le message part au bon moment ; la réception voit qui a répondu."
+        },
+        {
+          "titre": "Rapports",
+          "texte": "Le point du matin pour la direction : occupation, arrivées, départs, chiffre de la veille.",
+          "avant": "Une heure de copier-coller chaque matin.",
+          "apres": "Le rapport arrive prêt à 8 h, au même format chaque jour."
+        },
+        {
+          "titre": "Check-in",
+          "texte": "Préparer les arrivées du jour : chambres prêtes, heures d’arrivée, demandes particulières.",
+          "avant": "Trois listes à croiser entre la réception et la gouvernante.",
+          "apres": "Une seule liste partagée, à jour en continu."
+        },
+        {
+          "titre": "Demandes des voyageurs",
+          "texte": "Trier les demandes reçues (serviettes, taxi, table au restaurant) et les confier au bon service.",
+          "avant": "Les messages sont relayés à la main.",
+          "apres": "Chaque demande arrive au service concerné, avec son suivi."
+        }
+      ]
+    },
+    "client": {
+      "titre": "Déjà client Sojori ?",
+      "texte": "Demandez votre outil directement dans Studio, avec le bouton « Demander un outil » : l’assistant prépare le brief avec vous et le transmet à l’équipe Sojori Labs."
+    },
+    "formulaire": {
+      "titre": "Décrivez votre tâche",
+      "texte": "Votre demande arrive directement à l’équipe Sojori Labs, qui vous recontacte pour la cadrer avec vous.",
+      "nom": {
+        "lab": "Votre nom",
+        "ph": "Prénom et nom"
+      },
+      "hotel": {
+        "lab": "Votre établissement",
+        "ph": "Nom de l’hôtel ou du riad"
+      },
+      "ville": {
+        "lab": "Ville",
+        "ph": "Marrakech"
+      },
+      "email": {
+        "lab": "E-mail",
+        "ph": "vous@hotel.com"
+      },
+      "tel": {
+        "lab": "Téléphone ou WhatsApp",
+        "ph": "6 12 34 56 78"
+      },
+      "indicatif": "Indicatif",
+      "tache": {
+        "lab": "La tâche qui prend du temps à votre équipe",
+        "ph": "Chaque matin, la réception prépare à la main la liste des arrivées pour la gouvernante…"
+      },
+      "outil": {
+        "lab": "L’outil utilisé aujourd’hui",
+        "ph": "Excel, cahier, WhatsApp…"
+      },
+      "frequence": {
+        "lab": "À quelle fréquence ?",
+        "choisir": "Choisir",
+        "valeurs": {
+          "plusieurs_fois_par_jour": "Plusieurs fois par jour",
+          "quotidienne": "Chaque jour",
+          "hebdomadaire": "Chaque semaine",
+          "mensuelle": "Chaque mois",
+          "ponctuelle": "De temps en temps"
+        }
+      },
+      "contact": "Un e-mail ou un téléphone suffit pour vous recontacter.",
+      "envoyer": "Envoyer ma demande",
+      "envoi": "Envoi en cours…",
+      "mention": "Vos coordonnées servent uniquement à étudier votre demande et à vous recontacter.",
+      "erreurs": {
+        "nom": "Indiquez votre nom.",
+        "hotel": "Indiquez le nom de votre établissement.",
+        "tache": "Décrivez la tâche en une phrase ou deux.",
+        "contact": "Indiquez un e-mail ou un téléphone pour être recontacté.",
+        "email": "Vérifiez l’adresse e-mail.",
+        "envoi": "L’envoi a échoué. Réessayez dans un instant ou écrivez-nous à commercial@sojori.com."
+      },
+      "merci": {
+        "titre": "Demande reçue",
+        "texte": "Merci. L’équipe Sojori Labs étudie votre tâche et vous recontacte pour cadrer l’outil avec vous.",
+        "autre": "Décrire une autre tâche"
+      }
     }
   }
 }

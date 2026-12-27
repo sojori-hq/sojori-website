@@ -47,6 +47,7 @@ export function PiedDePage() {
             <ul>
               <li><Link href="/about" prefetch={false}>{t('about')}</Link></li>
               <li><Link href="/clients/nommos-beach-resort" prefetch={false}>{s('nav.clients')}</Link></li>
+              <li><Link href="/labs" prefetch={false}>{s('footer.labs')}</Link></li>
               <li><Link href="/mcp" prefetch={false}>{t('mcpDev')}</Link></li>
             </ul>
           </nav>

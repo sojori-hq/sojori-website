@@ -126,7 +126,8 @@
     }
   },
   "footer": {
-    "tagline": "Hotel software · PMS, restaurant POS, AI agents"
+    "tagline": "Hotel software · PMS, restaurant POS, AI agents",
+    "labs": "Sojori Labs"
   },
   "commun": {
     "demander": "Request a private demo",
@@ -1884,6 +1885,264 @@
       "email": "your e-mail",
       "tel": "your phone",
       "signe": "Thirty minutes, one-to-one, on a typical stay at your property."
+    }
+  },
+  "labs": {
+    "meta": {
+      "title": "Sojori Labs — you dreamed it, Sojori builds it",
+      "description": "From customer request to code factory: a hotel describes what takes up its team’s time, Sojori ships the tool within days. More than 20 features already delivered for a 5-star hotel in Marrakech."
+    },
+    "surtitre": "Sojori Labs · From customer request to code factory",
+    "titre": "You dreamed it. Sojori builds it.",
+    "texte": "A task takes up your team’s time? Describe it. Your request enters our production line and the tool comes out within days, connected to your Sojori data. It then becomes a building block other hotels can switch on in turn.",
+    "cta": "Describe my task",
+    "ticket": {
+      "titre": "A real request",
+      "client": "A 5-star hotel in Marrakech",
+      "demandeLib": "Requested · Dec 23, 9:58 pm",
+      "demande": "“Late check-out should be offered on WhatsApp, at the hotel’s prices, and confirmed in one message.”",
+      "livreLib": "Live · Dec 24, 2:48 am",
+      "delaiLib": "Lead time",
+      "delai": "5 hours"
+    },
+    "chaine": {
+      "surtitre": "Our code factory",
+      "titre": "The request goes in, the finished tool comes out",
+      "etapes": [
+        {
+          "t": "The request",
+          "d": "You describe the task in a few lines, on this page or right inside Studio."
+        },
+        {
+          "t": "The brief",
+          "d": "The problem, who uses the tool, the data it reads, the expected result. You approve the scope."
+        },
+        {
+          "t": "The code",
+          "d": "Our team and our agents build, test and review it, on your real data."
+        },
+        {
+          "t": "Live",
+          "d": "The tool lands in your workspace within days, then joins the catalogue for other hotels."
+        }
+      ]
+    },
+    "preuve": {
+      "surtitre": "The proof",
+      "titre": "A 5-star hotel in Marrakech asked. Sojori delivered.",
+      "texte": "Since our collaboration began in December 2026: more than 20 features requested by the hotel, all already built into Sojori. Two examples, from request to go-live.",
+      "demandeLib": "The request",
+      "integre": "Already built into Sojori",
+      "liste": [
+        {
+          "titre": "Late check-out at the hotel’s prices",
+          "demande": "Offer late check-out on WhatsApp, at the hotel’s rates, paid and confirmed in one message.",
+          "delai": "5 hours",
+          "detail": "Requested at 9:58 pm, live at 2:48 am."
+        },
+        {
+          "titre": "The club entrance",
+          "demande": "Past guests enter the club with their WhatsApp, under the Sojori brand.",
+          "delai": "1 day",
+          "detail": "Decided on December 26, delivered on the 27th."
+        }
+      ],
+      "fonctionsTitre": "24 features already built into Sojori",
+      "fonctions": [
+        {
+          "titre": "Paid late check-out",
+          "texte": "Offered on WhatsApp, paid and confirmed in one message."
+        },
+        {
+          "titre": "Arrival time",
+          "texte": "Guests pick their time, paid slots included; reception is notified."
+        },
+        {
+          "titre": "Online check-in",
+          "texte": "Documents and signature before arrival, reminders two days and one day ahead."
+        },
+        {
+          "titre": "City tax by link",
+          "texte": "Paid from WhatsApp, the guest app or the assistant."
+        },
+        {
+          "titre": "Change or cancel a stay",
+          "texte": "From WhatsApp, under the booking’s own conditions."
+        },
+        {
+          "titre": "Tables across the group’s restaurants",
+          "texte": "A table booked in every restaurant, right from the stay."
+        },
+        {
+          "titre": "Club entrance",
+          "texte": "Past guests enter with their WhatsApp."
+        },
+        {
+          "titre": "Club floor plan",
+          "texte": "Table bookings and evening rates."
+        },
+        {
+          "titre": "Room service",
+          "texte": "Orders go to the kitchen with allergies, paid or charged to the room."
+        },
+        {
+          "titre": "Guest app",
+          "texte": "The whole stay: arrival, bookings, messaging, receipts, guide."
+        },
+        {
+          "titre": "Discover Marrakech",
+          "texte": "Places, audio tours and excursions in the guest app."
+        },
+        {
+          "titre": "Phone assistant",
+          "texte": "Zina answers calls, gives a quote and hands over to the team."
+        },
+        {
+          "titre": "Answers from the FAQ",
+          "texte": "The assistant reads the hotel’s information before calling on the team."
+        },
+        {
+          "titre": "Booking emails",
+          "texte": "A suggested reply to approve, and the guest guided to WhatsApp."
+        },
+        {
+          "titre": "Adults-only hotel",
+          "texte": "A child announced: a reply ready to approve and a task for reception."
+        },
+        {
+          "titre": "One inbox for the group",
+          "texte": "Emails from both hotels gathered in one inbox."
+        },
+        {
+          "titre": "Shared partners",
+          "texte": "One hotel’s partners also sold by the group’s other hotel."
+        },
+        {
+          "titre": "Staff app",
+          "texte": "Track and manage the hotel staff’s absences, with each person’s schedule and tasks, in their own language, Darija included."
+        },
+        {
+          "titre": "Request routing",
+          "texte": "Every request received on WhatsApp routed to the right department, with its follow-up."
+        },
+        {
+          "titre": "Housekeeping by floor",
+          "texte": "Housekeepers assigned by floor, team sized per room."
+        },
+        {
+          "titre": "Call escalation",
+          "texte": "A card to accept, decline or transfer, showing who took it."
+        },
+        {
+          "titre": "Group marketing",
+          "texte": "Campaign results by property, every morning for management."
+        },
+        {
+          "titre": "Management dashboard",
+          "texte": "Four management tabs and a daily summary."
+        },
+        {
+          "titre": "Reports and exports",
+          "texte": "PDF, Excel and CSV, emailed at the time you choose."
+        }
+      ]
+    },
+    "exemples": {
+      "surtitre": "And for your hotel",
+      "titre": "What you can ask for",
+      "avant": "Today",
+      "apres": "With the tool",
+      "liste": [
+        {
+          "titre": "Follow-ups",
+          "texte": "Remind each guest whose police registration form still awaits their ID, the day before arrival.",
+          "avant": "Reception calls guests one by one.",
+          "apres": "The message goes out at the right time; reception sees who replied."
+        },
+        {
+          "titre": "Reports",
+          "texte": "The morning briefing for management: occupancy, arrivals, departures, yesterday’s revenue.",
+          "avant": "An hour of copy-paste every morning.",
+          "apres": "The report arrives ready at 8 am, in the same format every day."
+        },
+        {
+          "titre": "Check-in",
+          "texte": "Prepare today’s arrivals: rooms ready, arrival times, special requests.",
+          "avant": "Three lists to cross-check between reception and housekeeping.",
+          "apres": "One shared list, always up to date."
+        },
+        {
+          "titre": "Guest requests",
+          "texte": "Sort incoming requests (towels, taxi, a restaurant table) and route them to the right department.",
+          "avant": "Messages are passed on by hand.",
+          "apres": "Each request reaches the right department, with its follow-up."
+        }
+      ]
+    },
+    "client": {
+      "titre": "Already a Sojori client?",
+      "texte": "Request your tool directly in Studio, with the “Request a tool” button: the assistant prepares the brief with you and sends it to the Sojori Labs team."
+    },
+    "formulaire": {
+      "titre": "Describe your task",
+      "texte": "Your request goes straight to the Sojori Labs team, who will get back to you to scope it together.",
+      "nom": {
+        "lab": "Your name",
+        "ph": "First and last name"
+      },
+      "hotel": {
+        "lab": "Your property",
+        "ph": "Hotel or riad name"
+      },
+      "ville": {
+        "lab": "City",
+        "ph": "Marrakech"
+      },
+      "email": {
+        "lab": "Email",
+        "ph": "you@hotel.com"
+      },
+      "tel": {
+        "lab": "Phone or WhatsApp",
+        "ph": "6 12 34 56 78"
+      },
+      "indicatif": "Country code",
+      "tache": {
+        "lab": "The task that takes up your team’s time",
+        "ph": "Every morning, reception prepares the arrivals list for housekeeping by hand…"
+      },
+      "outil": {
+        "lab": "The tool used today",
+        "ph": "Excel, notebook, WhatsApp…"
+      },
+      "frequence": {
+        "lab": "How often?",
+        "choisir": "Choose",
+        "valeurs": {
+          "plusieurs_fois_par_jour": "Several times a day",
+          "quotidienne": "Every day",
+          "hebdomadaire": "Every week",
+          "mensuelle": "Every month",
+          "ponctuelle": "From time to time"
+        }
+      },
+      "contact": "An email or a phone number is enough to get back to you.",
+      "envoyer": "Send my request",
+      "envoi": "Sending…",
+      "mention": "Your details are used only to study your request and get back to you.",
+      "erreurs": {
+        "nom": "Enter your name.",
+        "hotel": "Enter your property’s name.",
+        "tache": "Describe the task in a sentence or two.",
+        "contact": "Enter an email or a phone number so we can get back to you.",
+        "email": "Check the email address.",
+        "envoi": "Sending failed. Try again in a moment or write to commercial@sojori.com."
+      },
+      "merci": {
+        "titre": "Request received",
+        "texte": "Thank you. The Sojori Labs team is studying your task and will get back to you to scope the tool together.",
+        "autre": "Describe another task"
+      }
     }
   }
 }
