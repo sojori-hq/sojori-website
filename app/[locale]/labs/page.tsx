@@ -20,7 +20,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
   return (
     <Coque>
       <BandeauTest />
-      <Labs locale={locale} />
+      <Labs />
     </Coque>
   );
 }
