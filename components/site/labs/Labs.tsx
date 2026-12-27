@@ -78,6 +78,7 @@ export async function Labs({ locale }: { locale: string }) {
               <div className="labs-preuve-delai"><strong>{p.delai}</strong></div>
               <div className="labs-preuve-corps">
                 <h3>{p.titre}</h3>
+                <p className="labs-preuve-integre">{t('preuve.integre')}</p>
                 <p className="labs-preuve-demande"><span>{t('preuve.demandeLib')}</span> {p.demande}</p>
                 <p className="labs-preuve-detail">{p.detail}</p>
               </div>

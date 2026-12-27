@@ -1930,8 +1930,9 @@
     "preuve": {
       "surtitre": "La preuve",
       "titre": "Un hôtel 5 étoiles de Marrakech a demandé. Sojori a livré.",
-      "texte": "Cinq demandes de décembre 2026, de la demande à la mise en service.",
+      "texte": "Cinq demandes de décembre 2026, de la demande à la mise en service. Chacune est déjà intégrée à Sojori.",
       "demandeLib": "La demande",
+      "integre": "Déjà intégré à Sojori",
       "liste": [
         {
           "titre": "Le départ tardif aux prix de l’hôtel",

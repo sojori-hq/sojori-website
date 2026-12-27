@@ -1930,8 +1930,9 @@
     "preuve": {
       "surtitre": "The proof",
       "titre": "A 5-star hotel in Marrakech asked. Sojori delivered.",
-      "texte": "Five requests from December 2026, from request to go-live.",
+      "texte": "Five requests from December 2026, from request to go-live. Each one is already built into Sojori.",
       "demandeLib": "The request",
+      "integre": "Already built into Sojori",
       "liste": [
         {
           "titre": "Late check-out at the hotel’s prices",

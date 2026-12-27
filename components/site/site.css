@@ -705,6 +705,8 @@ html[dir='rtl'] .sj3 .pager button { transform: scaleX(-1); }
 .sj3 .labs-preuve-demande { color: var(--ink); }
 .sj3 .labs-preuve-demande span { font-size: .74rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--amber-deep); margin-inline-end: 6px; }
 .sj3 .labs-preuve-detail { font-size: .92rem; color: var(--muted); }
+.sj3 .labs-preuve-integre { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px; background: rgba(46, 125, 50, .1); color: #2e7d32; font-size: .74rem; font-weight: 700; letter-spacing: .04em; white-space: nowrap; }
+.sj3 .labs-preuve-integre::before { content: '✓'; }
 @media (max-width: 640px) { .sj3 .labs-preuve { grid-template-columns: 1fr; gap: 12px; padding: 18px; } .sj3 .labs-preuve-delai strong { width: auto; min-height: 44px; font-size: 1.1rem; } }
 .sj3 .labs-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
 .sj3 .labs-etapes { list-style: none; padding: 0; }
