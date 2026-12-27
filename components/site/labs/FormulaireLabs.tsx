@@ -72,7 +72,6 @@ export function FormulaireLabs({ textes, locale }: { textes: TextesFormulaireLab
       return;
     }
     setEnvoi(true);
-    const source = new URLSearchParams(window.location.search).get('source')?.slice(0, 60) || 'website';
     const tel = v.tel.replace(/\D/g, '').replace(/^0+/, '');
     try {
       const res = await fetch('/api/v1/demo/labs', {
@@ -89,7 +88,6 @@ export function FormulaireLabs({ textes, locale }: { textes: TextesFormulaireLab
           outilActuel: v.outil.trim(),
           frequence: v.frequence,
           langue: locale,
-          source,
           siteWeb: v.siteWeb,
         }),
       });

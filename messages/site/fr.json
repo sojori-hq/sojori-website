@@ -1889,55 +1889,85 @@
   },
   "labs": {
     "meta": {
-      "title": "Sojori Labs — l’outil sur mesure pour la tâche qui prend du temps à votre équipe",
-      "description": "Décrivez une tâche répétitive de votre hôtel : relances, rapports, check-in, demandes des voyageurs. Sojori construit l’outil ou l’agent qui la prend en charge, branché sur vos données."
+      "title": "Sojori Labs — vous l’avez rêvé, Sojori le fait",
+      "description": "From customer request to code factory : un hôtel décrit ce qui fait perdre du temps à son équipe, Sojori livre l’outil en quelques jours. Départ tardif, tables, club, app voyageur, rapports comme Mews."
     },
-    "surtitre": "Sojori Labs",
-    "titre": "Une tâche prend du temps à votre équipe ? Sojori construit l’outil.",
-    "texte": "Décrivez-la en quelques lignes. Notre équipe conçoit l’outil ou l’agent qui la prend en charge, branché sur vos données Sojori. Chaque outil devient une brique que d’autres hôtels peuvent activer : il s’améliore avec chaque établissement qui l’utilise.",
+    "surtitre": "Sojori Labs · From customer request to code factory",
+    "titre": "Vous l’avez rêvé, Sojori le fait.",
+    "texte": "Une tâche fait perdre du temps à votre équipe ? Décrivez-la. Votre demande entre dans notre chaîne de fabrication et l’outil en sort en quelques jours, branché sur vos données Sojori. Il devient ensuite une brique que d’autres hôtels activent à leur tour.",
     "cta": "Décrire ma tâche",
-    "brief": {
-      "titre": "Exemple de brief",
-      "lignes": [
+    "ticket": {
+      "titre": "Une vraie demande",
+      "client": "Un hôtel 5 étoiles de Marrakech",
+      "demandeLib": "Demandé · 23/12, 21 h 58",
+      "demande": "« Le départ tardif doit être proposé dans WhatsApp, aux prix de l’hôtel, et confirmé en un message. »",
+      "livreLib": "En service · 24/12, 2 h 48",
+      "delaiLib": "Délai",
+      "delai": "5 heures"
+    },
+    "chaine": {
+      "surtitre": "Notre chaîne de fabrication",
+      "titre": "La demande entre, l’outil livré sort",
+      "etapes": [
         {
-          "k": "Problème",
-          "v": "La liste des arrivées est refaite à la main chaque matin."
+          "t": "La demande",
+          "d": "Vous décrivez la tâche en quelques lignes, sur cette page ou directement dans Studio."
         },
         {
-          "k": "Qui l’utilise",
-          "v": "La réception et la gouvernante."
+          "t": "Le brief",
+          "d": "Le problème, qui utilise l’outil, les données lues, le résultat attendu. Vous validez le périmètre."
         },
         {
-          "k": "Données lues",
-          "v": "Réservations du jour, état des chambres, demandes des voyageurs."
+          "t": "Le code",
+          "d": "Notre équipe et nos agents construisent, testent et relisent, sur vos vraies données."
         },
         {
-          "k": "Résultat attendu",
-          "v": "Une liste prête à 7 h, partagée sur WhatsApp."
+          "t": "En service",
+          "d": "L’outil arrive dans votre espace en quelques jours, puis rejoint le catalogue des autres hôtels."
         }
       ]
     },
-    "principe": {
-      "surtitre": "Le principe",
-      "titre": "De votre tâche à une brique Sojori",
-      "etapes": [
+    "preuve": {
+      "surtitre": "La preuve",
+      "titre": "Un hôtel 5 étoiles de Marrakech a demandé. Sojori a livré.",
+      "texte": "Cinq demandes de décembre 2026, de la demande à la mise en service.",
+      "demandeLib": "La demande",
+      "liste": [
         {
-          "t": "Vous décrivez la tâche",
-          "d": "Ce que fait votre équipe, à quelle fréquence, avec quel outil aujourd’hui. Quelques lignes suffisent."
+          "titre": "Le départ tardif aux prix de l’hôtel",
+          "demande": "Proposer le départ tardif dans WhatsApp, aux tarifs de l’hôtel, payable et confirmé en un message.",
+          "delai": "5 heures",
+          "detail": "Demandé à 21 h 58, en service à 2 h 48."
         },
         {
-          "t": "Nous cadrons ensemble",
-          "d": "Nous revenons vers vous avec un brief clair : le problème, qui utilise l’outil, les données lues, le résultat attendu. Vous validez le périmètre."
+          "titre": "Les tables des restaurants du groupe",
+          "demande": "Réserver une table dans chaque restaurant du groupe, directement depuis le séjour.",
+          "delai": "1 jour",
+          "detail": "Cartes et liens reçus le 26 décembre, réservation en service dans la nuit."
         },
         {
-          "t": "L’outil rejoint Sojori",
-          "d": "Il arrive dans votre espace, relié à vos réservations, à votre équipe et à WhatsApp. Il devient une brique que les autres hôtels activent à leur tour."
+          "titre": "L’entrée du club",
+          "demande": "Les anciens clients entrent au club avec leur WhatsApp, sous la marque Sojori.",
+          "delai": "1 jour",
+          "detail": "Décidée le 26 décembre, livrée le 27."
+        },
+        {
+          "titre": "Le parcours du séjour dans l’app voyageur",
+          "demande": "Une app pour tout le séjour : arrivée, réservations, club, room service.",
+          "delai": "1 soirée",
+          "detail": "Première version complète en une soirée, enrichie chaque jour depuis."
+        },
+        {
+          "titre": "Les rapports comme Mews",
+          "demande": "Chaque chiffre identique à celui de Mews, jour par jour.",
+          "delai": "Le jour même",
+          "detail": "Données clés identiques à Mews le jour de la demande ; la Business Intelligence complète, exports compris, en 16 jours."
         }
       ]
     },
     "exemples": {
-      "surtitre": "Des exemples d’hôtellerie",
-      "titre": "Les tâches qu’un outil peut prendre en charge",
+      "surtitre": "Et pour votre hôtel",
+      "titre": "Ce que vous pouvez demander",
       "avant": "Aujourd’hui",
       "apres": "Avec l’outil",
       "liste": [

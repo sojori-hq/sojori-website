@@ -1889,55 +1889,85 @@
   },
   "labs": {
     "meta": {
-      "title": "Sojori Labs — a custom tool for the task that takes up your team’s time",
-      "description": "Describe a repetitive task at your hotel: follow-ups, reports, check-in, guest requests. Sojori builds the tool or agent that handles it, connected to your data."
+      "title": "Sojori Labs — you dreamed it, Sojori builds it",
+      "description": "From customer request to code factory: a hotel describes what takes up its team’s time, Sojori ships the tool within days. Late check-out, tables, club, guest app, Mews-grade reports."
     },
-    "surtitre": "Sojori Labs",
-    "titre": "A task takes up your team’s time? Sojori builds the tool.",
-    "texte": "Describe it in a few lines. Our team designs the tool or agent that handles it, connected to your Sojori data. Every tool becomes a building block other hotels can switch on: it gets better with each property that uses it.",
+    "surtitre": "Sojori Labs · From customer request to code factory",
+    "titre": "You dreamed it. Sojori builds it.",
+    "texte": "A task takes up your team’s time? Describe it. Your request enters our production line and the tool comes out within days, connected to your Sojori data. It then becomes a building block other hotels can switch on in turn.",
     "cta": "Describe my task",
-    "brief": {
-      "titre": "Sample brief",
-      "lignes": [
+    "ticket": {
+      "titre": "A real request",
+      "client": "A 5-star hotel in Marrakech",
+      "demandeLib": "Requested · Dec 23, 9:58 pm",
+      "demande": "“Late check-out should be offered on WhatsApp, at the hotel’s prices, and confirmed in one message.”",
+      "livreLib": "Live · Dec 24, 2:48 am",
+      "delaiLib": "Lead time",
+      "delai": "5 hours"
+    },
+    "chaine": {
+      "surtitre": "Our code factory",
+      "titre": "The request goes in, the finished tool comes out",
+      "etapes": [
         {
-          "k": "Problem",
-          "v": "The arrivals list is rebuilt by hand every morning."
+          "t": "The request",
+          "d": "You describe the task in a few lines, on this page or right inside Studio."
         },
         {
-          "k": "Who uses it",
-          "v": "Reception and housekeeping."
+          "t": "The brief",
+          "d": "The problem, who uses the tool, the data it reads, the expected result. You approve the scope."
         },
         {
-          "k": "Data read",
-          "v": "Today’s bookings, room status, guest requests."
+          "t": "The code",
+          "d": "Our team and our agents build, test and review it, on your real data."
         },
         {
-          "k": "Expected result",
-          "v": "A list ready at 7 am, shared on WhatsApp."
+          "t": "Live",
+          "d": "The tool lands in your workspace within days, then joins the catalogue for other hotels."
         }
       ]
     },
-    "principe": {
-      "surtitre": "How it works",
-      "titre": "From your task to a Sojori building block",
-      "etapes": [
+    "preuve": {
+      "surtitre": "The proof",
+      "titre": "A 5-star hotel in Marrakech asked. Sojori delivered.",
+      "texte": "Five requests from December 2026, from request to go-live.",
+      "demandeLib": "The request",
+      "liste": [
         {
-          "t": "You describe the task",
-          "d": "What your team does, how often, and with which tool today. A few lines are enough."
+          "titre": "Late check-out at the hotel’s prices",
+          "demande": "Offer late check-out on WhatsApp, at the hotel’s rates, paid and confirmed in one message.",
+          "delai": "5 hours",
+          "detail": "Requested at 9:58 pm, live at 2:48 am."
         },
         {
-          "t": "We scope it together",
-          "d": "We come back with a clear brief: the problem, who uses the tool, the data it reads, the expected result. You approve the scope."
+          "titre": "Tables across the group’s restaurants",
+          "demande": "Book a table in every restaurant of the group, right from the stay.",
+          "delai": "1 day",
+          "detail": "Menus and links received on December 26, booking live overnight."
         },
         {
-          "t": "The tool joins Sojori",
-          "d": "It arrives in your workspace, connected to your bookings, your team and WhatsApp. It becomes a building block other hotels can switch on in turn."
+          "titre": "The club entrance",
+          "demande": "Past guests enter the club with their WhatsApp, under the Sojori brand.",
+          "delai": "1 day",
+          "detail": "Decided on December 26, delivered on the 27th."
+        },
+        {
+          "titre": "The stay journey in the guest app",
+          "demande": "One app for the whole stay: arrival, bookings, club, room service.",
+          "delai": "1 evening",
+          "detail": "First complete version in one evening, improved every day since."
+        },
+        {
+          "titre": "Mews-grade reports",
+          "demande": "Every figure identical to Mews, day by day.",
+          "delai": "Same day",
+          "detail": "Key figures matching Mews on the day of the request; the full Business Intelligence, exports included, in 16 days."
         }
       ]
     },
     "exemples": {
-      "surtitre": "Hospitality examples",
-      "titre": "Tasks a tool can take over",
+      "surtitre": "And for your hotel",
+      "titre": "What you can ask for",
       "avant": "Today",
       "apres": "With the tool",
       "liste": [

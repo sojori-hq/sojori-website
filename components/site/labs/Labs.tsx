@@ -4,19 +4,21 @@ import { FormulaireLabs, type TextesFormulaireLabs } from './FormulaireLabs';
 
 type Etape = { t: string; d: string };
 type Exemple = { titre: string; texte: string; avant: string; apres: string };
+type Preuve = { titre: string; demande: string; delai: string; detail: string };
 
 /**
- * « Sojori Labs » : un hôtel décrit la tâche qui fait perdre du temps à son équipe, Sojori construit l'outil ou l'agent ;
- * chaque outil devient une brique activable par les autres hôtels. Le principe, des exemples d'hôtellerie, puis le formulaire
- * (lead `labs` dans le CRM). Aucun prix sur cette page.
+ * « Sojori Labs » — From customer request to code factory : un hôtel décrit ce qui fait perdre du temps à son équipe,
+ * Sojori livre l'outil en quelques jours ; chaque outil devient une brique activable par les autres hôtels. Page marketing :
+ * l'accroche, une vraie demande (ticket), la chaîne en quatre étapes, la preuve (cinq demandes réelles d'un hôtel client,
+ * anonyme, avec leur délai), ce qu'on peut demander, puis le formulaire (lead `labs` dans le CRM). Aucun prix.
  */
 export async function Labs({ locale }: { locale: string }) {
   const t = await getTranslations('site.labs');
   const s = await getTranslations('site.salon');
   const c = await getTranslations('site.commun');
-  const etapes = t.raw('principe.etapes') as Etape[];
+  const etapes = t.raw('chaine.etapes') as Etape[];
+  const preuves = t.raw('preuve.liste') as Preuve[];
   const exemples = t.raw('exemples.liste') as Exemple[];
-  const brief = t.raw('brief.lignes') as { k: string; v: string }[];
   const textes = {
     ...(t.raw('formulaire') as Omit<TextesFormulaireLabs, 'paysTextes'>),
     paysTextes: s.raw('paysTextes') as TextesFormulaireLabs['paysTextes'],
@@ -35,24 +37,29 @@ export async function Labs({ locale }: { locale: string }) {
               <Bouton href="/demo" variante="ligne">{c('demander')}</Bouton>
             </div>
           </div>
-          <aside className="labs-brief" aria-label={t('brief.titre')}>
-            <Etiquette type="sojori">{t('brief.titre')}</Etiquette>
-            <dl>
-              {brief.map((l) => (
-                <div key={l.k}>
-                  <dt>{l.k}</dt>
-                  <dd>{l.v}</dd>
-                </div>
-              ))}
-            </dl>
-            <p className="note">{c('illustratif')}</p>
+          <aside className="labs-ticket" aria-label={t('ticket.titre')}>
+            <div className="labs-ticket-tete">
+              <Etiquette type="sojori">{t('ticket.titre')}</Etiquette>
+              <span className="labs-ticket-client">{t('ticket.client')}</span>
+            </div>
+            <div className="labs-ticket-ligne">
+              <p className="labs-ticket-lib">{t('ticket.demandeLib')}</p>
+              <p className="labs-ticket-demande">{t('ticket.demande')}</p>
+            </div>
+            <div className="labs-ticket-ligne labs-ticket-ligne--ok">
+              <p className="labs-ticket-lib">✓ {t('ticket.livreLib')}</p>
+            </div>
+            <div className="labs-ticket-delai">
+              <span>{t('ticket.delaiLib')}</span>
+              <strong>{t('ticket.delai')}</strong>
+            </div>
           </aside>
         </div>
       </section>
 
       <Section alt>
-        <TeteSection surtitre={t('principe.surtitre')} titre={t('principe.titre')} />
-        <ol className="grille grille--3 labs-etapes">
+        <TeteSection surtitre={t('chaine.surtitre')} titre={t('chaine.titre')} />
+        <ol className="grille grille--4 labs-chaine">
           {etapes.map((e, k) => (
             <li key={e.t} className="carte">
               <span className="labs-num" aria-hidden="true">{k + 1}</span>
@@ -64,6 +71,22 @@ export async function Labs({ locale }: { locale: string }) {
       </Section>
 
       <Section>
+        <TeteSection surtitre={t('preuve.surtitre')} titre={t('preuve.titre')} texte={t('preuve.texte')} />
+        <ul className="labs-preuves">
+          {preuves.map((p) => (
+            <li key={p.titre} className="labs-preuve">
+              <div className="labs-preuve-delai"><strong>{p.delai}</strong></div>
+              <div className="labs-preuve-corps">
+                <h3>{p.titre}</h3>
+                <p className="labs-preuve-demande"><span>{t('preuve.demandeLib')}</span> {p.demande}</p>
+                <p className="labs-preuve-detail">{p.detail}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </Section>
+
+      <Section alt>
         <TeteSection surtitre={t('exemples.surtitre')} titre={t('exemples.titre')} />
         <div className="grille grille--cartes">
           {exemples.map((x) => (
@@ -79,7 +102,7 @@ export async function Labs({ locale }: { locale: string }) {
         </div>
       </Section>
 
-      <Section alt id="demande" className="labs-demande">
+      <Section id="demande" className="labs-demande">
         <FormulaireLabs textes={textes} locale={locale} />
         <div className="start labs-client">
           <Etiquette type="ia">{t('client.titre')}</Etiquette>
