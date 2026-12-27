@@ -1895,7 +1895,8 @@
     "surtitre": "Sojori Labs · From customer request to code factory",
     "titre": "You dreamed it, Sojori builds it.",
     "texte": "Is your team missing a feature? Request it from your Sojori space. Sojori’s agents analyse it and reply. Once the request is accepted, our code factory builds it and makes it available to every client.",
-    "cta": "Request a feature",
+    "cta": "Book a demo",
+    "dejaClient": "Already a Sojori client?",
     "ticket": {
       "titre": "Sample request",
       "client": "A 5-star hotel in Marrakech",
@@ -1950,70 +1951,13 @@
       ],
       "dispo": "Available to every Sojori client"
     },
+    "fin": {
+      "titre": "Sojori Labs for your hotel",
+      "texte": "Book a demo: we show you how a request from your team becomes a Sojori feature."
+    },
     "client": {
       "titre": "Already a Sojori client?",
-      "texte": "Request your feature right in your Studio space, with the “Request a tool” button: Sojori’s agents analyse your request and reply to you."
-    },
-    "formulaire": {
-      "titre": "Describe your task",
-      "texte": "Your request goes straight to the Sojori Labs team, who will get back to you to scope it together.",
-      "nom": {
-        "lab": "Your name",
-        "ph": "First and last name"
-      },
-      "hotel": {
-        "lab": "Your property",
-        "ph": "Hotel or riad name"
-      },
-      "ville": {
-        "lab": "City",
-        "ph": "Marrakech"
-      },
-      "email": {
-        "lab": "Email",
-        "ph": "you@hotel.com"
-      },
-      "tel": {
-        "lab": "Phone or WhatsApp",
-        "ph": "6 12 34 56 78"
-      },
-      "indicatif": "Country code",
-      "tache": {
-        "lab": "The task that takes up your team’s time",
-        "ph": "Every morning, reception prepares the arrivals list for housekeeping by hand…"
-      },
-      "outil": {
-        "lab": "The tool used today",
-        "ph": "Excel, notebook, WhatsApp…"
-      },
-      "frequence": {
-        "lab": "How often?",
-        "choisir": "Choose",
-        "valeurs": {
-          "plusieurs_fois_par_jour": "Several times a day",
-          "quotidienne": "Every day",
-          "hebdomadaire": "Every week",
-          "mensuelle": "Every month",
-          "ponctuelle": "From time to time"
-        }
-      },
-      "contact": "An email or a phone number is enough to get back to you.",
-      "envoyer": "Send my request",
-      "envoi": "Sending…",
-      "mention": "Your details are used only to study your request and get back to you.",
-      "erreurs": {
-        "nom": "Enter your name.",
-        "hotel": "Enter your property’s name.",
-        "tache": "Describe the task in a sentence or two.",
-        "contact": "Enter an email or a phone number so we can get back to you.",
-        "email": "Check the email address.",
-        "envoi": "Sending failed. Try again in a moment or write to commercial@sojori.com."
-      },
-      "merci": {
-        "titre": "Request received",
-        "texte": "Thank you. The Sojori Labs team is studying your task and will get back to you to scope the tool together.",
-        "autre": "Describe another task"
-      }
+      "texte": "Request your feature from your Sojori space, with the “Request a tool” button: Sojori’s agents analyse your request and reply to you."
     }
   }
 }

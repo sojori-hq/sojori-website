@@ -705,27 +705,6 @@ html[dir='rtl'] .sj3 .pager button { transform: scaleX(-1); }
 .sj3 .labs-etapes { list-style: none; padding: 0; }
 .sj3 .labs-num { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 999px; background: var(--gold-grad); color: var(--ink); font-weight: 700; }
 .sj3 .labs-demande .wrap { display: flex; flex-direction: column; gap: 28px; max-width: 920px; }
-.sj3 .labs-form { background: var(--white); border: 1px solid var(--line); border-radius: 22px; padding: clamp(22px, 4vw, 40px); display: flex; flex-direction: column; gap: 26px; scroll-margin-top: 96px; }
-.sj3 .labs-grille { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 20px; }
-.sj3 .labs-champ { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
-.sj3 .labs-champ--large { grid-column: 1 / -1; }
-.sj3 .labs-champ label { font-weight: 600; }
-.sj3 .labs-champ > input, .sj3 .labs-champ select, .sj3 .labs-champ textarea, .sj3 .labs-champ .row-tel > input { min-height: 52px; border-radius: 14px; border: 1.5px solid var(--line); background: var(--white); padding: 12px 16px; font: 500 1rem var(--sans); color: var(--ink); min-width: 0; width: 100%; }
-.sj3 .labs-champ textarea { resize: vertical; line-height: 1.5; }
-.sj3 .labs-champ input::placeholder, .sj3 .labs-champ textarea::placeholder { color: #A8A299; }
-.sj3 .labs-champ :is(input, select, textarea):focus { outline: 3px solid var(--amber); outline-offset: 1px; border-color: var(--ink); }
-.sj3 .labs-champ [aria-invalid='true'] { border-color: #B91C1C; }
-.sj3 .labs-champ .row-tel { flex: none; align-items: stretch; }
-.sj3 .labs-champ .row-tel .sj2-combo { flex: none; }
-.sj3 .labs-champ .row-tel > input { flex: 1 1 auto; }
-.sj3 .labs-champ .row-tel .sj2-combo__bouton { width: 100%; min-height: 52px; border-radius: 14px; border: 1.5px solid var(--line); padding: 0 16px; font: 500 1rem var(--sans); }
-.sj3 .labs-champ .err { margin-top: 0; min-height: 0; }
-.sj3 .labs-champ .small, .sj3 .labs-envoi .small { font-size: .86rem; color: var(--soft); }
-.sj3 .labs-piege { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.sj3 .labs-envoi { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; }
-.sj3 .labs-envoi .small { flex: 1 1 280px; }
-.sj3 .labs-envoi .err { flex: 1 1 100%; margin-top: 0; }
-.sj3 .labs-merci { align-items: flex-start; }
-.sj3 .labs-merci h2 { outline: none; }
-.sj3 .labs-coche { width: 56px; height: 56px; border-radius: 999px; background: var(--gold-grad); display: inline-flex; align-items: center; justify-content: center; font-size: 1.6rem; font-weight: 700; }
-@media (max-width: 640px) { .sj3 .labs-grille { grid-template-columns: 1fr; } }
+.sj3 .labs-fin { background: var(--white); border: 1px solid var(--line); border-radius: 22px; padding: clamp(26px, 4vw, 44px); display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+.sj3 .labs-fin h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); letter-spacing: -.02em; }
+.sj3 .labs-fin p { color: var(--muted); max-width: 56ch; }

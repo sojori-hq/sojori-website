@@ -1,6 +1,5 @@
 import { getTranslations } from 'next-intl/server';
 import { Bouton, Etiquette, Section, TeteSection } from '../ui';
-import { FormulaireLabs, type TextesFormulaireLabs } from './FormulaireLabs';
 
 type Etape = { t: string; d: string };
 
@@ -8,19 +7,14 @@ type Etape = { t: string; d: string };
  * « Sojori Labs » — From customer request to code factory. Le client demande depuis son espace Sojori la fonction qui
  * manque à son équipe ; les agents Sojori l'analysent et lui répondent ; acceptée, la code factory la construit et la met
  * à disposition de tous les clients. Page marketing : l'accroche, un exemple de demande (ticket), le process en quatre
- * étapes, un seul exemple détaillé (l'App staff pour les absences), puis le formulaire (lead `labs` dans le CRM). Aucun prix.
+ * étapes, un seul exemple détaillé (l'App staff pour les absences), puis la demande de démo. Le client demande ses
+ * fonctions depuis son espace Sojori (Studio, « Demander un outil »), jamais sur le site. Aucun prix.
  */
-export async function Labs({ locale }: { locale: string }) {
+export async function Labs() {
   const t = await getTranslations('site.labs');
-  const s = await getTranslations('site.salon');
-  const c = await getTranslations('site.commun');
   const etapes = t.raw('chaine.etapes') as Etape[];
   const statuts = t.raw('ticket.etapes') as string[];
   const fonctions = t.raw('exemple.liste') as Etape[];
-  const textes = {
-    ...(t.raw('formulaire') as Omit<TextesFormulaireLabs, 'paysTextes'>),
-    paysTextes: s.raw('paysTextes') as TextesFormulaireLabs['paysTextes'],
-  };
 
   return (
     <>
@@ -31,8 +25,8 @@ export async function Labs({ locale }: { locale: string }) {
             <h1>{t('titre')}</h1>
             <p className="lead">{t('texte')}</p>
             <div className="labs-actions">
-              <a className="btn btn--grand" href="#demande">{t('cta')}</a>
-              <Bouton href="/demo" variante="ligne">{c('demander')}</Bouton>
+              <Bouton href="/demo">{t('cta')}</Bouton>
+              <a className="btn btn--ligne" href="#espace">{t('dejaClient')}</a>
             </div>
           </div>
           <aside className="labs-ticket" aria-label={t('ticket.titre')}>
@@ -79,8 +73,12 @@ export async function Labs({ locale }: { locale: string }) {
         <p className="labs-dispo">{t('exemple.dispo')}</p>
       </Section>
 
-      <Section id="demande" className="labs-demande">
-        <FormulaireLabs textes={textes} locale={locale} />
+      <Section id="espace" className="labs-demande">
+        <div className="labs-fin">
+          <h2>{t('fin.titre')}</h2>
+          <p>{t('fin.texte')}</p>
+          <Bouton href="/demo">{t('cta')}</Bouton>
+        </div>
         <div className="start labs-client">
           <Etiquette type="ia">{t('client.titre')}</Etiquette>
           <p>{t('client.texte')}</p>

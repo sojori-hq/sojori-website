@@ -1895,7 +1895,8 @@
     "surtitre": "Sojori Labs · From customer request to code factory",
     "titre": "Vous l’avez rêvé, Sojori le fait.",
     "texte": "Il manque une fonction à votre équipe ? Demandez-la depuis votre espace Sojori. Les agents Sojori l’analysent et vous répondent. Une fois la demande acceptée, notre code factory la construit et la met à disposition de tous les clients.",
-    "cta": "Demander une fonction",
+    "cta": "Demander une démo",
+    "dejaClient": "Déjà client Sojori ?",
     "ticket": {
       "titre": "Exemple de demande",
       "client": "Un hôtel 5 étoiles de Marrakech",
@@ -1950,70 +1951,13 @@
       ],
       "dispo": "Disponible pour tous les clients Sojori"
     },
+    "fin": {
+      "titre": "Sojori Labs pour votre hôtel",
+      "texte": "Demandez une démo : nous vous montrons comment une demande de votre équipe devient une fonction de Sojori."
+    },
     "client": {
       "titre": "Déjà client Sojori ?",
-      "texte": "Demandez votre fonction directement dans votre espace Studio, avec le bouton « Demander un outil » : les agents Sojori analysent votre demande et vous répondent."
-    },
-    "formulaire": {
-      "titre": "Décrivez votre tâche",
-      "texte": "Votre demande arrive directement à l’équipe Sojori Labs, qui vous recontacte pour la cadrer avec vous.",
-      "nom": {
-        "lab": "Votre nom",
-        "ph": "Prénom et nom"
-      },
-      "hotel": {
-        "lab": "Votre établissement",
-        "ph": "Nom de l’hôtel ou du riad"
-      },
-      "ville": {
-        "lab": "Ville",
-        "ph": "Marrakech"
-      },
-      "email": {
-        "lab": "E-mail",
-        "ph": "vous@hotel.com"
-      },
-      "tel": {
-        "lab": "Téléphone ou WhatsApp",
-        "ph": "6 12 34 56 78"
-      },
-      "indicatif": "Indicatif",
-      "tache": {
-        "lab": "La tâche qui prend du temps à votre équipe",
-        "ph": "Chaque matin, la réception prépare à la main la liste des arrivées pour la gouvernante…"
-      },
-      "outil": {
-        "lab": "L’outil utilisé aujourd’hui",
-        "ph": "Excel, cahier, WhatsApp…"
-      },
-      "frequence": {
-        "lab": "À quelle fréquence ?",
-        "choisir": "Choisir",
-        "valeurs": {
-          "plusieurs_fois_par_jour": "Plusieurs fois par jour",
-          "quotidienne": "Chaque jour",
-          "hebdomadaire": "Chaque semaine",
-          "mensuelle": "Chaque mois",
-          "ponctuelle": "De temps en temps"
-        }
-      },
-      "contact": "Un e-mail ou un téléphone suffit pour vous recontacter.",
-      "envoyer": "Envoyer ma demande",
-      "envoi": "Envoi en cours…",
-      "mention": "Vos coordonnées servent uniquement à étudier votre demande et à vous recontacter.",
-      "erreurs": {
-        "nom": "Indiquez votre nom.",
-        "hotel": "Indiquez le nom de votre établissement.",
-        "tache": "Décrivez la tâche en une phrase ou deux.",
-        "contact": "Indiquez un e-mail ou un téléphone pour être recontacté.",
-        "email": "Vérifiez l’adresse e-mail.",
-        "envoi": "L’envoi a échoué. Réessayez dans un instant ou écrivez-nous à commercial@sojori.com."
-      },
-      "merci": {
-        "titre": "Demande reçue",
-        "texte": "Merci. L’équipe Sojori Labs étudie votre tâche et vous recontacte pour cadrer l’outil avec vous.",
-        "autre": "Décrire une autre tâche"
-      }
+      "texte": "Demandez votre fonction depuis votre espace Sojori, avec le bouton « Demander un outil » : les agents Sojori analysent votre demande et vous répondent."
     }
   }
 }
