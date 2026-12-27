@@ -1898,7 +1898,7 @@
     "cta": "Describe my task",
     "ticket": {
       "titre": "A real request",
-      "client": "A 5-star hotel in Marrakech",
+      "client": "Nommos, a 5-star hotel in Marrakech",
       "demandeLib": "Requested · Dec 23, 9:58 pm",
       "demande": "“Late check-out should be offered on WhatsApp, at the hotel’s prices, and confirmed in one message.”",
       "livreLib": "Live · Dec 24, 2:48 am",
@@ -1929,7 +1929,7 @@
     },
     "preuve": {
       "surtitre": "The proof",
-      "titre": "A 5-star hotel in Marrakech asked. Sojori delivered.",
+      "titre": "Nommos, a 5-star hotel in Marrakech, asked. Sojori delivered.",
       "texte": "Five requests from December 2026, from request to go-live.",
       "demandeLib": "The request",
       "liste": [

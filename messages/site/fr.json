@@ -1898,7 +1898,7 @@
     "cta": "Décrire ma tâche",
     "ticket": {
       "titre": "Une vraie demande",
-      "client": "Un hôtel 5 étoiles de Marrakech",
+      "client": "Le Nommos, hôtel 5 étoiles de Marrakech",
       "demandeLib": "Demandé · 23/12, 21 h 58",
       "demande": "« Le départ tardif doit être proposé dans WhatsApp, aux prix de l’hôtel, et confirmé en un message. »",
       "livreLib": "En service · 24/12, 2 h 48",
@@ -1929,7 +1929,7 @@
     },
     "preuve": {
       "surtitre": "La preuve",
-      "titre": "Un hôtel 5 étoiles de Marrakech a demandé. Sojori a livré.",
+      "titre": "Le Nommos, hôtel 5 étoiles de Marrakech, a demandé. Sojori a livré.",
       "texte": "Cinq demandes de décembre 2026, de la demande à la mise en service.",
       "demandeLib": "La demande",
       "liste": [
