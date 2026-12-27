@@ -8,7 +8,7 @@ export const LANGUES_CLAIRES: readonly string[] = ['fr', 'en'];
 export const estClaire = (locale: string) => LANGUES_CLAIRES.includes(locale);
 
 /** Les pages qui n'existent qu'en version claire (pas d'ancienne page à montrer dans les autres langues). */
-export const PAGES_CLAIRES = ['/plateforme', '/etablissements'] as const;
+export const PAGES_CLAIRES = ['/plateforme', '/etablissements', '/labs'] as const;
 
 /** Métadonnées d'une page claire : hreflang limités aux langues traduites (pas de lien vers une page absente). */
 export function seoClaire({ title, description, chemin, locale }: { title: string; description: string; chemin: string; locale: string }): Metadata {

@@ -680,3 +680,46 @@ html[dir='rtl'] .sj3 .pager button { transform: scaleX(-1); }
 /* Bouton de lecture posé sur la photo du premier écran */
 .sj3 .vplay { position: absolute; inset: 0; margin: auto; width: 76px; height: 76px; border-radius: 50%; border: 0; background: var(--amber); color: var(--ink); display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 14px 34px -10px rgba(20,17,10,.55), 0 0 0 8px rgba(255,255,255,.55); }
 .sj3 .vplay:hover { background: var(--amber-hover); }
+
+/* Sojori Labs (/labs) : le principe, les exemples, le formulaire de demande (décembre 2026). */
+.sj3 .labs-hero { background: radial-gradient(1100px 520px at 85% 0%, #FBF1D3 0%, rgba(251,241,211,0) 62%), var(--white); }
+.sj3 .labs-hero h1 { font-size: clamp(2.1rem, 4vw, 3.4rem) !important; max-width: 18ch; }
+.sj3 .labs-hero-grille { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
+.sj3 .labs-brief { background: var(--white); border: 1px solid var(--line); border-radius: 22px; padding: 28px; box-shadow: 0 22px 50px rgba(60,40,0,.10); display: flex; flex-direction: column; gap: 16px; }
+.sj3 .labs-brief .tag { align-self: flex-start; }
+.sj3 .labs-brief dl { margin: 0; display: flex; flex-direction: column; gap: 14px; }
+.sj3 .labs-brief dl > div { border-inline-start: 3px solid var(--amber); padding-inline-start: 14px; }
+.sj3 .labs-brief dt { font-size: .76rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--amber-deep); }
+.sj3 .labs-brief dd { margin: 2px 0 0; color: var(--ink); font-weight: 500; }
+.sj3 .labs-brief .note { font-size: .8rem; color: var(--soft); }
+@media (max-width: 900px) { .sj3 .labs-hero-grille { grid-template-columns: 1fr; } }
+.sj3 .labs-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+.sj3 .labs-etapes { list-style: none; padding: 0; }
+.sj3 .labs-num { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 999px; background: var(--gold-grad); color: var(--ink); font-weight: 700; }
+.sj3 .labs-avant-apres { display: flex; flex-direction: column; gap: 10px; margin-top: auto; padding-top: 12px; border-top: 1px solid var(--line); }
+.sj3 .labs-avant-apres p { font-size: .92rem !important; display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; }
+.sj3 .labs-demande .wrap { display: flex; flex-direction: column; gap: 28px; max-width: 920px; }
+.sj3 .labs-form { background: var(--white); border: 1px solid var(--line); border-radius: 22px; padding: clamp(22px, 4vw, 40px); display: flex; flex-direction: column; gap: 26px; scroll-margin-top: 96px; }
+.sj3 .labs-grille { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 20px; }
+.sj3 .labs-champ { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.sj3 .labs-champ--large { grid-column: 1 / -1; }
+.sj3 .labs-champ label { font-weight: 600; }
+.sj3 .labs-champ > input, .sj3 .labs-champ select, .sj3 .labs-champ textarea, .sj3 .labs-champ .row-tel > input { min-height: 52px; border-radius: 14px; border: 1.5px solid var(--line); background: var(--white); padding: 12px 16px; font: 500 1rem var(--sans); color: var(--ink); min-width: 0; width: 100%; }
+.sj3 .labs-champ textarea { resize: vertical; line-height: 1.5; }
+.sj3 .labs-champ input::placeholder, .sj3 .labs-champ textarea::placeholder { color: #A8A299; }
+.sj3 .labs-champ :is(input, select, textarea):focus { outline: 3px solid var(--amber); outline-offset: 1px; border-color: var(--ink); }
+.sj3 .labs-champ [aria-invalid='true'] { border-color: #B91C1C; }
+.sj3 .labs-champ .row-tel { flex: none; align-items: stretch; }
+.sj3 .labs-champ .row-tel .sj2-combo { flex: none; }
+.sj3 .labs-champ .row-tel > input { flex: 1 1 auto; }
+.sj3 .labs-champ .row-tel .sj2-combo__bouton { width: 100%; min-height: 52px; border-radius: 14px; border: 1.5px solid var(--line); padding: 0 16px; font: 500 1rem var(--sans); }
+.sj3 .labs-champ .err { margin-top: 0; min-height: 0; }
+.sj3 .labs-champ .small, .sj3 .labs-envoi .small { font-size: .86rem; color: var(--soft); }
+.sj3 .labs-piege { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.sj3 .labs-envoi { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; }
+.sj3 .labs-envoi .small { flex: 1 1 280px; }
+.sj3 .labs-envoi .err { flex: 1 1 100%; margin-top: 0; }
+.sj3 .labs-merci { align-items: flex-start; }
+.sj3 .labs-merci h2 { outline: none; }
+.sj3 .labs-coche { width: 56px; height: 56px; border-radius: 999px; background: var(--gold-grad); display: inline-flex; align-items: center; justify-content: center; font-size: 1.6rem; font-weight: 700; }
+@media (max-width: 640px) { .sj3 .labs-grille { grid-template-columns: 1fr; } }

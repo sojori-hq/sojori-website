@@ -126,7 +126,8 @@
     }
   },
   "footer": {
-    "tagline": "Logiciel hôtelier · PMS, caisse restaurant, agents IA"
+    "tagline": "Logiciel hôtelier · PMS, caisse restaurant, agents IA",
+    "labs": "Sojori Labs"
   },
   "commun": {
     "demander": "Demander une démo privée",
@@ -1884,6 +1885,152 @@
       "email": "votre e-mail",
       "tel": "votre téléphone",
       "signe": "Trente minutes, en tête-à-tête, sur un séjour type de votre établissement."
+    }
+  },
+  "labs": {
+    "meta": {
+      "title": "Sojori Labs — l’outil sur mesure pour la tâche qui prend du temps à votre équipe",
+      "description": "Décrivez une tâche répétitive de votre hôtel : relances, rapports, check-in, demandes des voyageurs. Sojori construit l’outil ou l’agent qui la prend en charge, branché sur vos données."
+    },
+    "surtitre": "Sojori Labs",
+    "titre": "Une tâche prend du temps à votre équipe ? Sojori construit l’outil.",
+    "texte": "Décrivez-la en quelques lignes. Notre équipe conçoit l’outil ou l’agent qui la prend en charge, branché sur vos données Sojori. Chaque outil devient une brique que d’autres hôtels peuvent activer : il s’améliore avec chaque établissement qui l’utilise.",
+    "cta": "Décrire ma tâche",
+    "brief": {
+      "titre": "Exemple de brief",
+      "lignes": [
+        {
+          "k": "Problème",
+          "v": "La liste des arrivées est refaite à la main chaque matin."
+        },
+        {
+          "k": "Qui l’utilise",
+          "v": "La réception et la gouvernante."
+        },
+        {
+          "k": "Données lues",
+          "v": "Réservations du jour, état des chambres, demandes des voyageurs."
+        },
+        {
+          "k": "Résultat attendu",
+          "v": "Une liste prête à 7 h, partagée sur WhatsApp."
+        }
+      ]
+    },
+    "principe": {
+      "surtitre": "Le principe",
+      "titre": "De votre tâche à une brique Sojori",
+      "etapes": [
+        {
+          "t": "Vous décrivez la tâche",
+          "d": "Ce que fait votre équipe, à quelle fréquence, avec quel outil aujourd’hui. Quelques lignes suffisent."
+        },
+        {
+          "t": "Nous cadrons ensemble",
+          "d": "Nous revenons vers vous avec un brief clair : le problème, qui utilise l’outil, les données lues, le résultat attendu. Vous validez le périmètre."
+        },
+        {
+          "t": "L’outil rejoint Sojori",
+          "d": "Il arrive dans votre espace, relié à vos réservations, à votre équipe et à WhatsApp. Il devient une brique que les autres hôtels activent à leur tour."
+        }
+      ]
+    },
+    "exemples": {
+      "surtitre": "Des exemples d’hôtellerie",
+      "titre": "Les tâches qu’un outil peut prendre en charge",
+      "avant": "Aujourd’hui",
+      "apres": "Avec l’outil",
+      "liste": [
+        {
+          "titre": "Relances",
+          "texte": "Relancer chaque voyageur dont la fiche de police attend encore sa pièce d’identité, la veille de l’arrivée.",
+          "avant": "La réception appelle les voyageurs un par un.",
+          "apres": "Le message part au bon moment ; la réception voit qui a répondu."
+        },
+        {
+          "titre": "Rapports",
+          "texte": "Le point du matin pour la direction : occupation, arrivées, départs, chiffre de la veille.",
+          "avant": "Une heure de copier-coller chaque matin.",
+          "apres": "Le rapport arrive prêt à 8 h, au même format chaque jour."
+        },
+        {
+          "titre": "Check-in",
+          "texte": "Préparer les arrivées du jour : chambres prêtes, heures d’arrivée, demandes particulières.",
+          "avant": "Trois listes à croiser entre la réception et la gouvernante.",
+          "apres": "Une seule liste partagée, à jour en continu."
+        },
+        {
+          "titre": "Demandes des voyageurs",
+          "texte": "Trier les demandes reçues (serviettes, taxi, table au restaurant) et les confier au bon service.",
+          "avant": "Les messages sont relayés à la main.",
+          "apres": "Chaque demande arrive au service concerné, avec son suivi."
+        }
+      ]
+    },
+    "client": {
+      "titre": "Déjà client Sojori ?",
+      "texte": "Demandez votre outil directement dans Studio, avec le bouton « Demander un outil » : l’assistant prépare le brief avec vous et le transmet à l’équipe Sojori Labs."
+    },
+    "formulaire": {
+      "titre": "Décrivez votre tâche",
+      "texte": "Votre demande arrive directement à l’équipe Sojori Labs, qui vous recontacte pour la cadrer avec vous.",
+      "nom": {
+        "lab": "Votre nom",
+        "ph": "Prénom et nom"
+      },
+      "hotel": {
+        "lab": "Votre établissement",
+        "ph": "Nom de l’hôtel ou du riad"
+      },
+      "ville": {
+        "lab": "Ville",
+        "ph": "Marrakech"
+      },
+      "email": {
+        "lab": "E-mail",
+        "ph": "vous@hotel.com"
+      },
+      "tel": {
+        "lab": "Téléphone ou WhatsApp",
+        "ph": "6 12 34 56 78"
+      },
+      "indicatif": "Indicatif",
+      "tache": {
+        "lab": "La tâche qui prend du temps à votre équipe",
+        "ph": "Chaque matin, la réception prépare à la main la liste des arrivées pour la gouvernante…"
+      },
+      "outil": {
+        "lab": "L’outil utilisé aujourd’hui",
+        "ph": "Excel, cahier, WhatsApp…"
+      },
+      "frequence": {
+        "lab": "À quelle fréquence ?",
+        "choisir": "Choisir",
+        "valeurs": {
+          "plusieurs_fois_par_jour": "Plusieurs fois par jour",
+          "quotidienne": "Chaque jour",
+          "hebdomadaire": "Chaque semaine",
+          "mensuelle": "Chaque mois",
+          "ponctuelle": "De temps en temps"
+        }
+      },
+      "contact": "Un e-mail ou un téléphone suffit pour vous recontacter.",
+      "envoyer": "Envoyer ma demande",
+      "envoi": "Envoi en cours…",
+      "mention": "Vos coordonnées servent uniquement à étudier votre demande et à vous recontacter.",
+      "erreurs": {
+        "nom": "Indiquez votre nom.",
+        "hotel": "Indiquez le nom de votre établissement.",
+        "tache": "Décrivez la tâche en une phrase ou deux.",
+        "contact": "Indiquez un e-mail ou un téléphone pour être recontacté.",
+        "email": "Vérifiez l’adresse e-mail.",
+        "envoi": "L’envoi a échoué. Réessayez dans un instant ou écrivez-nous à commercial@sojori.com."
+      },
+      "merci": {
+        "titre": "Demande reçue",
+        "texte": "Merci. L’équipe Sojori Labs étudie votre tâche et vous recontacte pour cadrer l’outil avec vous.",
+        "autre": "Décrire une autre tâche"
+      }
     }
   }
 }

@@ -126,7 +126,8 @@
     }
   },
   "footer": {
-    "tagline": "Hotel software · PMS, restaurant POS, AI agents"
+    "tagline": "Hotel software · PMS, restaurant POS, AI agents",
+    "labs": "Sojori Labs"
   },
   "commun": {
     "demander": "Request a private demo",
@@ -1884,6 +1885,152 @@
       "email": "your e-mail",
       "tel": "your phone",
       "signe": "Thirty minutes, one-to-one, on a typical stay at your property."
+    }
+  },
+  "labs": {
+    "meta": {
+      "title": "Sojori Labs — a custom tool for the task that takes up your team’s time",
+      "description": "Describe a repetitive task at your hotel: follow-ups, reports, check-in, guest requests. Sojori builds the tool or agent that handles it, connected to your data."
+    },
+    "surtitre": "Sojori Labs",
+    "titre": "A task takes up your team’s time? Sojori builds the tool.",
+    "texte": "Describe it in a few lines. Our team designs the tool or agent that handles it, connected to your Sojori data. Every tool becomes a building block other hotels can switch on: it gets better with each property that uses it.",
+    "cta": "Describe my task",
+    "brief": {
+      "titre": "Sample brief",
+      "lignes": [
+        {
+          "k": "Problem",
+          "v": "The arrivals list is rebuilt by hand every morning."
+        },
+        {
+          "k": "Who uses it",
+          "v": "Reception and housekeeping."
+        },
+        {
+          "k": "Data read",
+          "v": "Today’s bookings, room status, guest requests."
+        },
+        {
+          "k": "Expected result",
+          "v": "A list ready at 7 am, shared on WhatsApp."
+        }
+      ]
+    },
+    "principe": {
+      "surtitre": "How it works",
+      "titre": "From your task to a Sojori building block",
+      "etapes": [
+        {
+          "t": "You describe the task",
+          "d": "What your team does, how often, and with which tool today. A few lines are enough."
+        },
+        {
+          "t": "We scope it together",
+          "d": "We come back with a clear brief: the problem, who uses the tool, the data it reads, the expected result. You approve the scope."
+        },
+        {
+          "t": "The tool joins Sojori",
+          "d": "It arrives in your workspace, connected to your bookings, your team and WhatsApp. It becomes a building block other hotels can switch on in turn."
+        }
+      ]
+    },
+    "exemples": {
+      "surtitre": "Hospitality examples",
+      "titre": "Tasks a tool can take over",
+      "avant": "Today",
+      "apres": "With the tool",
+      "liste": [
+        {
+          "titre": "Follow-ups",
+          "texte": "Remind each guest whose police registration form still awaits their ID, the day before arrival.",
+          "avant": "Reception calls guests one by one.",
+          "apres": "The message goes out at the right time; reception sees who replied."
+        },
+        {
+          "titre": "Reports",
+          "texte": "The morning briefing for management: occupancy, arrivals, departures, yesterday’s revenue.",
+          "avant": "An hour of copy-paste every morning.",
+          "apres": "The report arrives ready at 8 am, in the same format every day."
+        },
+        {
+          "titre": "Check-in",
+          "texte": "Prepare today’s arrivals: rooms ready, arrival times, special requests.",
+          "avant": "Three lists to cross-check between reception and housekeeping.",
+          "apres": "One shared list, always up to date."
+        },
+        {
+          "titre": "Guest requests",
+          "texte": "Sort incoming requests (towels, taxi, a restaurant table) and route them to the right department.",
+          "avant": "Messages are passed on by hand.",
+          "apres": "Each request reaches the right department, with its follow-up."
+        }
+      ]
+    },
+    "client": {
+      "titre": "Already a Sojori client?",
+      "texte": "Request your tool directly in Studio, with the “Request a tool” button: the assistant prepares the brief with you and sends it to the Sojori Labs team."
+    },
+    "formulaire": {
+      "titre": "Describe your task",
+      "texte": "Your request goes straight to the Sojori Labs team, who will get back to you to scope it together.",
+      "nom": {
+        "lab": "Your name",
+        "ph": "First and last name"
+      },
+      "hotel": {
+        "lab": "Your property",
+        "ph": "Hotel or riad name"
+      },
+      "ville": {
+        "lab": "City",
+        "ph": "Marrakech"
+      },
+      "email": {
+        "lab": "Email",
+        "ph": "you@hotel.com"
+      },
+      "tel": {
+        "lab": "Phone or WhatsApp",
+        "ph": "6 12 34 56 78"
+      },
+      "indicatif": "Country code",
+      "tache": {
+        "lab": "The task that takes up your team’s time",
+        "ph": "Every morning, reception prepares the arrivals list for housekeeping by hand…"
+      },
+      "outil": {
+        "lab": "The tool used today",
+        "ph": "Excel, notebook, WhatsApp…"
+      },
+      "frequence": {
+        "lab": "How often?",
+        "choisir": "Choose",
+        "valeurs": {
+          "plusieurs_fois_par_jour": "Several times a day",
+          "quotidienne": "Every day",
+          "hebdomadaire": "Every week",
+          "mensuelle": "Every month",
+          "ponctuelle": "From time to time"
+        }
+      },
+      "contact": "An email or a phone number is enough to get back to you.",
+      "envoyer": "Send my request",
+      "envoi": "Sending…",
+      "mention": "Your details are used only to study your request and get back to you.",
+      "erreurs": {
+        "nom": "Enter your name.",
+        "hotel": "Enter your property’s name.",
+        "tache": "Describe the task in a sentence or two.",
+        "contact": "Enter an email or a phone number so we can get back to you.",
+        "email": "Check the email address.",
+        "envoi": "Sending failed. Try again in a moment or write to commercial@sojori.com."
+      },
+      "merci": {
+        "titre": "Request received",
+        "texte": "Thank you. The Sojori Labs team is studying your task and will get back to you to scope the tool together.",
+        "autre": "Describe another task"
+      }
     }
   }
 }
