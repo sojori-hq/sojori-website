@@ -1890,198 +1890,69 @@
   "labs": {
     "meta": {
       "title": "Sojori Labs — you dreamed it, Sojori builds it",
-      "description": "From customer request to code factory: a hotel describes what takes up its team’s time, Sojori ships the tool within days. More than 20 features already delivered for a 5-star hotel in Marrakech."
+      "description": "From customer request to code factory: request the feature your team is missing from your Sojori space. Sojori’s agents analyse it and reply; once accepted, the code factory builds it for every client."
     },
     "surtitre": "Sojori Labs · From customer request to code factory",
-    "titre": "You dreamed it. Sojori builds it.",
-    "texte": "A task takes up your team’s time? Describe it. Your request enters our production line and the tool comes out within days, connected to your Sojori data. It then becomes a building block other hotels can switch on in turn.",
-    "cta": "Describe my task",
+    "titre": "You dreamed it, Sojori builds it.",
+    "texte": "Is your team missing a feature? Request it from your Sojori space. Sojori’s agents analyse it and reply. Once the request is accepted, our code factory builds it and makes it available to every client.",
+    "cta": "Request a feature",
     "ticket": {
-      "titre": "A real request",
+      "titre": "Sample request",
       "client": "A 5-star hotel in Marrakech",
-      "demandeLib": "Requested · Dec 23, 9:58 pm",
-      "demande": "“Late check-out should be offered on WhatsApp, at the hotel’s prices, and confirmed in one message.”",
-      "livreLib": "Live · Dec 24, 2:48 am",
-      "delaiLib": "Lead time",
-      "delai": "5 hours"
+      "demandeLib": "The request",
+      "demande": "“My team needs to report absences, see their schedule and send their medical certificate from the staff app.”",
+      "etapes": [
+        "Requested from the Sojori space",
+        "Analysed by Sojori’s agents",
+        "Accepted, built by the code factory",
+        "Available to every client"
+      ]
     },
     "chaine": {
-      "surtitre": "Our code factory",
-      "titre": "The request goes in, the finished tool comes out",
+      "surtitre": "The process",
+      "titre": "From your request to the delivered feature",
       "etapes": [
         {
-          "t": "The request",
-          "d": "You describe the task in a few lines, on this page or right inside Studio."
+          "t": "You ask",
+          "d": "From your Sojori space, the “Request a tool” button: describe the feature your team is missing."
         },
         {
-          "t": "The brief",
-          "d": "The problem, who uses the tool, the data it reads, the expected result. You approve the scope."
+          "t": "Sojori’s agents analyse",
+          "d": "They prepare the brief: the need, who uses it, the data involved. Then they reply to you."
         },
         {
-          "t": "The code",
-          "d": "Our team and our agents build, test and review it, on your real data."
+          "t": "The code factory builds",
+          "d": "Once the request is accepted, our team and our agents develop, test and review the feature."
         },
         {
-          "t": "Live",
-          "d": "The tool lands in your workspace within days, then joins the catalogue for other hotels."
+          "t": "Available to all",
+          "d": "The feature arrives in your space, then becomes available to every Sojori client."
         }
       ]
     },
-    "preuve": {
-      "surtitre": "The proof",
-      "titre": "A 5-star hotel in Marrakech asked. Sojori delivered.",
-      "texte": "Since our collaboration began in December 2026: more than 20 features requested by the hotel, all already built into Sojori. Two examples, from request to go-live.",
-      "demandeLib": "The request",
-      "integre": "Already built into Sojori",
+    "exemple": {
+      "surtitre": "An example",
+      "titre": "The staff app for managing absences",
+      "texte": "A 5-star hotel in Marrakech wanted to track its team’s absences right in the staff app. Here is what the feature brings.",
       "liste": [
         {
-          "titre": "Late check-out at the hotel’s prices",
-          "demande": "Offer late check-out on WhatsApp, at the hotel’s rates, paid and confirmed in one message.",
-          "delai": "5 hours",
-          "detail": "Requested at 9:58 pm, live at 2:48 am."
+          "t": "Absences",
+          "d": "Employees report an absence from the staff app; their manager tracks and approves it."
         },
         {
-          "titre": "The club entrance",
-          "demande": "Past guests enter the club with their WhatsApp, under the Sojori brand.",
-          "delai": "1 day",
-          "detail": "Decided on December 26, delivered on the 27th."
+          "t": "Schedule",
+          "d": "Everyone checks their weekly schedule, always up to date."
+        },
+        {
+          "t": "Medical certificate",
+          "d": "The certificate is sent from the app and attached to the absence."
         }
       ],
-      "fonctionsTitre": "24 features already built into Sojori",
-      "fonctions": [
-        {
-          "titre": "Paid late check-out",
-          "texte": "Offered on WhatsApp, paid and confirmed in one message."
-        },
-        {
-          "titre": "Arrival time",
-          "texte": "Guests pick their time, paid slots included; reception is notified."
-        },
-        {
-          "titre": "Online check-in",
-          "texte": "Documents and signature before arrival, reminders two days and one day ahead."
-        },
-        {
-          "titre": "City tax by link",
-          "texte": "Paid from WhatsApp, the guest app or the assistant."
-        },
-        {
-          "titre": "Change or cancel a stay",
-          "texte": "From WhatsApp, under the booking’s own conditions."
-        },
-        {
-          "titre": "Tables across the group’s restaurants",
-          "texte": "A table booked in every restaurant, right from the stay."
-        },
-        {
-          "titre": "Club entrance",
-          "texte": "Past guests enter with their WhatsApp."
-        },
-        {
-          "titre": "Club floor plan",
-          "texte": "Table bookings and evening rates."
-        },
-        {
-          "titre": "Room service",
-          "texte": "Orders go to the kitchen with allergies, paid or charged to the room."
-        },
-        {
-          "titre": "Guest app",
-          "texte": "The whole stay: arrival, bookings, messaging, receipts, guide."
-        },
-        {
-          "titre": "Discover Marrakech",
-          "texte": "Places, audio tours and excursions in the guest app."
-        },
-        {
-          "titre": "Phone assistant",
-          "texte": "Zina answers calls, gives a quote and hands over to the team."
-        },
-        {
-          "titre": "Answers from the FAQ",
-          "texte": "The assistant reads the hotel’s information before calling on the team."
-        },
-        {
-          "titre": "Booking emails",
-          "texte": "A suggested reply to approve, and the guest guided to WhatsApp."
-        },
-        {
-          "titre": "Adults-only hotel",
-          "texte": "A child announced: a reply ready to approve and a task for reception."
-        },
-        {
-          "titre": "One inbox for the group",
-          "texte": "Emails from both hotels gathered in one inbox."
-        },
-        {
-          "titre": "Shared partners",
-          "texte": "One hotel’s partners also sold by the group’s other hotel."
-        },
-        {
-          "titre": "Staff app",
-          "texte": "Track and manage the hotel staff’s absences, with each person’s schedule and tasks, in their own language, Darija included."
-        },
-        {
-          "titre": "Request routing",
-          "texte": "Every request received on WhatsApp routed to the right department, with its follow-up."
-        },
-        {
-          "titre": "Housekeeping by floor",
-          "texte": "Housekeepers assigned by floor, team sized per room."
-        },
-        {
-          "titre": "Call escalation",
-          "texte": "A card to accept, decline or transfer, showing who took it."
-        },
-        {
-          "titre": "Group marketing",
-          "texte": "Campaign results by property, every morning for management."
-        },
-        {
-          "titre": "Management dashboard",
-          "texte": "Four management tabs and a daily summary."
-        },
-        {
-          "titre": "Reports and exports",
-          "texte": "PDF, Excel and CSV, emailed at the time you choose."
-        }
-      ]
-    },
-    "exemples": {
-      "surtitre": "And for your hotel",
-      "titre": "What you can ask for",
-      "avant": "Today",
-      "apres": "With the tool",
-      "liste": [
-        {
-          "titre": "Follow-ups",
-          "texte": "Remind each guest whose police registration form still awaits their ID, the day before arrival.",
-          "avant": "Reception calls guests one by one.",
-          "apres": "The message goes out at the right time; reception sees who replied."
-        },
-        {
-          "titre": "Reports",
-          "texte": "The morning briefing for management: occupancy, arrivals, departures, yesterday’s revenue.",
-          "avant": "An hour of copy-paste every morning.",
-          "apres": "The report arrives ready at 8 am, in the same format every day."
-        },
-        {
-          "titre": "Check-in",
-          "texte": "Prepare today’s arrivals: rooms ready, arrival times, special requests.",
-          "avant": "Three lists to cross-check between reception and housekeeping.",
-          "apres": "One shared list, always up to date."
-        },
-        {
-          "titre": "Guest requests",
-          "texte": "Sort incoming requests (towels, taxi, a restaurant table) and route them to the right department.",
-          "avant": "Messages are passed on by hand.",
-          "apres": "Each request reaches the right department, with its follow-up."
-        }
-      ]
+      "dispo": "Available to every Sojori client"
     },
     "client": {
       "titre": "Already a Sojori client?",
-      "texte": "Request your tool directly in Studio, with the “Request a tool” button: the assistant prepares the brief with you and sends it to the Sojori Labs team."
+      "texte": "Request your feature right in your Studio space, with the “Request a tool” button: Sojori’s agents analyse your request and reply to you."
     },
     "formulaire": {
       "titre": "Describe your task",
