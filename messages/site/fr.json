@@ -1890,7 +1890,7 @@
   "labs": {
     "meta": {
       "title": "Sojori Labs — vous l’avez rêvé, Sojori le fait",
-      "description": "From customer request to code factory : un hôtel décrit ce qui fait perdre du temps à son équipe, Sojori livre l’outil en quelques jours. Départ tardif, tables, club, app voyageur, rapports comme Mews."
+      "description": "From customer request to code factory : un hôtel décrit ce qui fait perdre du temps à son équipe, Sojori livre l’outil en quelques jours. Plus de 20 fonctions déjà livrées pour un hôtel 5 étoiles de Marrakech."
     },
     "surtitre": "Sojori Labs · From customer request to code factory",
     "titre": "Vous l’avez rêvé, Sojori le fait.",
@@ -1930,7 +1930,7 @@
     "preuve": {
       "surtitre": "La preuve",
       "titre": "Un hôtel 5 étoiles de Marrakech a demandé. Sojori a livré.",
-      "texte": "Cinq demandes de décembre 2026, de la demande à la mise en service. Chacune est déjà intégrée à Sojori.",
+      "texte": "Depuis le début de notre collaboration, en décembre 2026 : plus de 20 fonctions demandées par l’hôtel, toutes déjà intégrées à Sojori. Deux exemples, de la demande à la mise en service.",
       "demandeLib": "La demande",
       "integre": "Déjà intégré à Sojori",
       "liste": [
@@ -1941,28 +1941,109 @@
           "detail": "Demandé à 21 h 58, en service à 2 h 48."
         },
         {
-          "titre": "Les tables des restaurants du groupe",
-          "demande": "Réserver une table dans chaque restaurant du groupe, directement depuis le séjour.",
-          "delai": "1 jour",
-          "detail": "Cartes et liens reçus le 26 décembre, réservation en service dans la nuit."
-        },
-        {
           "titre": "L’entrée du club",
           "demande": "Les anciens clients entrent au club avec leur WhatsApp, sous la marque Sojori.",
           "delai": "1 jour",
           "detail": "Décidée le 26 décembre, livrée le 27."
+        }
+      ],
+      "fonctionsTitre": "24 fonctions déjà intégrées à Sojori",
+      "fonctions": [
+        {
+          "titre": "Départ tardif payant",
+          "texte": "Proposé dans WhatsApp, payé et confirmé en un message."
         },
         {
-          "titre": "Le parcours du séjour dans l’app voyageur",
-          "demande": "Une app pour tout le séjour : arrivée, réservations, club, room service.",
-          "delai": "1 soirée",
-          "detail": "Première version complète en une soirée, enrichie chaque jour depuis."
+          "titre": "Heure d’arrivée",
+          "texte": "Le voyageur choisit son heure, créneau payant compris ; la réception est avisée."
         },
         {
-          "titre": "Les rapports comme Mews",
-          "demande": "Chaque chiffre identique à celui de Mews, jour par jour.",
-          "delai": "Le jour même",
-          "detail": "Données clés identiques à Mews le jour de la demande ; la Business Intelligence complète, exports compris, en 16 jours."
+          "titre": "Enregistrement en ligne",
+          "texte": "Pièces et signature avant l’arrivée, rappels à J-2 et J-1."
+        },
+        {
+          "titre": "Taxe de séjour par lien",
+          "texte": "Payée depuis WhatsApp, l’app voyageur ou l’assistante."
+        },
+        {
+          "titre": "Modifier ou annuler son séjour",
+          "texte": "Depuis WhatsApp, selon les conditions de la réservation."
+        },
+        {
+          "titre": "Tables des restaurants du groupe",
+          "texte": "Une table réservée dans chaque restaurant, depuis le séjour."
+        },
+        {
+          "titre": "Entrée du club",
+          "texte": "Les anciens clients entrent avec leur WhatsApp."
+        },
+        {
+          "titre": "Plan de salle du club",
+          "texte": "Réservation par table et tarifs du soir."
+        },
+        {
+          "titre": "Room service",
+          "texte": "La commande part en cuisine, avec allergies, payée ou portée sur la note."
+        },
+        {
+          "titre": "App voyageur",
+          "texte": "Tout le séjour : arrivée, réservations, messagerie, reçus, guide."
+        },
+        {
+          "titre": "Visiter Marrakech",
+          "texte": "Lieux, parcours audio et excursions dans l’app voyageur."
+        },
+        {
+          "titre": "Assistante au téléphone",
+          "texte": "Zina répond aux appels, donne un devis et passe la main à l’équipe."
+        },
+        {
+          "titre": "Réponses tirées de la F&Q",
+          "texte": "L’assistante lit les informations de l’hôtel avant de solliciter l’équipe."
+        },
+        {
+          "titre": "E-mails Booking",
+          "texte": "Une réponse proposée à valider, et le voyageur orienté vers WhatsApp."
+        },
+        {
+          "titre": "Hôtel réservé aux adultes",
+          "texte": "Un enfant annoncé : réponse prête à valider et tâche pour la réception."
+        },
+        {
+          "titre": "Une boîte pour le groupe",
+          "texte": "Les e-mails des deux hôtels réunis dans une seule boîte."
+        },
+        {
+          "titre": "Partenaires partagés",
+          "texte": "Les partenaires d’un hôtel vendus aussi par l’autre hôtel du groupe."
+        },
+        {
+          "titre": "App staff",
+          "texte": "Suivre et gérer les absences du staff de l’hôtel, avec le planning et les tâches de chacun, dans sa langue, darija comprise."
+        },
+        {
+          "titre": "Tri des demandes",
+          "texte": "Chaque demande reçue sur WhatsApp confiée au bon service, avec son suivi."
+        },
+        {
+          "titre": "Ménage par étage",
+          "texte": "Les femmes de chambre affectées par étage, l’équipe dimensionnée par chambre."
+        },
+        {
+          "titre": "Escalade des appels",
+          "texte": "Une carte pour accepter, refuser ou transférer, avec le nom de qui a pris."
+        },
+        {
+          "titre": "Marketing du groupe",
+          "texte": "Les résultats des campagnes par établissement, chaque matin pour la direction."
+        },
+        {
+          "titre": "Pilotage de la direction",
+          "texte": "Quatre onglets de direction et une synthèse quotidienne."
+        },
+        {
+          "titre": "Rapports et exports",
+          "texte": "PDF, Excel et CSV, envoyés par e-mail à l’heure choisie."
         }
       ]
     },

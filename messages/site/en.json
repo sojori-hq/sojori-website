@@ -1890,7 +1890,7 @@
   "labs": {
     "meta": {
       "title": "Sojori Labs — you dreamed it, Sojori builds it",
-      "description": "From customer request to code factory: a hotel describes what takes up its team’s time, Sojori ships the tool within days. Late check-out, tables, club, guest app, Mews-grade reports."
+      "description": "From customer request to code factory: a hotel describes what takes up its team’s time, Sojori ships the tool within days. More than 20 features already delivered for a 5-star hotel in Marrakech."
     },
     "surtitre": "Sojori Labs · From customer request to code factory",
     "titre": "You dreamed it. Sojori builds it.",
@@ -1930,7 +1930,7 @@
     "preuve": {
       "surtitre": "The proof",
       "titre": "A 5-star hotel in Marrakech asked. Sojori delivered.",
-      "texte": "Five requests from December 2026, from request to go-live. Each one is already built into Sojori.",
+      "texte": "Since our collaboration began in December 2026: more than 20 features requested by the hotel, all already built into Sojori. Two examples, from request to go-live.",
       "demandeLib": "The request",
       "integre": "Already built into Sojori",
       "liste": [
@@ -1941,28 +1941,109 @@
           "detail": "Requested at 9:58 pm, live at 2:48 am."
         },
         {
-          "titre": "Tables across the group’s restaurants",
-          "demande": "Book a table in every restaurant of the group, right from the stay.",
-          "delai": "1 day",
-          "detail": "Menus and links received on December 26, booking live overnight."
-        },
-        {
           "titre": "The club entrance",
           "demande": "Past guests enter the club with their WhatsApp, under the Sojori brand.",
           "delai": "1 day",
           "detail": "Decided on December 26, delivered on the 27th."
+        }
+      ],
+      "fonctionsTitre": "24 features already built into Sojori",
+      "fonctions": [
+        {
+          "titre": "Paid late check-out",
+          "texte": "Offered on WhatsApp, paid and confirmed in one message."
         },
         {
-          "titre": "The stay journey in the guest app",
-          "demande": "One app for the whole stay: arrival, bookings, club, room service.",
-          "delai": "1 evening",
-          "detail": "First complete version in one evening, improved every day since."
+          "titre": "Arrival time",
+          "texte": "Guests pick their time, paid slots included; reception is notified."
         },
         {
-          "titre": "Mews-grade reports",
-          "demande": "Every figure identical to Mews, day by day.",
-          "delai": "Same day",
-          "detail": "Key figures matching Mews on the day of the request; the full Business Intelligence, exports included, in 16 days."
+          "titre": "Online check-in",
+          "texte": "Documents and signature before arrival, reminders two days and one day ahead."
+        },
+        {
+          "titre": "City tax by link",
+          "texte": "Paid from WhatsApp, the guest app or the assistant."
+        },
+        {
+          "titre": "Change or cancel a stay",
+          "texte": "From WhatsApp, under the booking’s own conditions."
+        },
+        {
+          "titre": "Tables across the group’s restaurants",
+          "texte": "A table booked in every restaurant, right from the stay."
+        },
+        {
+          "titre": "Club entrance",
+          "texte": "Past guests enter with their WhatsApp."
+        },
+        {
+          "titre": "Club floor plan",
+          "texte": "Table bookings and evening rates."
+        },
+        {
+          "titre": "Room service",
+          "texte": "Orders go to the kitchen with allergies, paid or charged to the room."
+        },
+        {
+          "titre": "Guest app",
+          "texte": "The whole stay: arrival, bookings, messaging, receipts, guide."
+        },
+        {
+          "titre": "Discover Marrakech",
+          "texte": "Places, audio tours and excursions in the guest app."
+        },
+        {
+          "titre": "Phone assistant",
+          "texte": "Zina answers calls, gives a quote and hands over to the team."
+        },
+        {
+          "titre": "Answers from the FAQ",
+          "texte": "The assistant reads the hotel’s information before calling on the team."
+        },
+        {
+          "titre": "Booking emails",
+          "texte": "A suggested reply to approve, and the guest guided to WhatsApp."
+        },
+        {
+          "titre": "Adults-only hotel",
+          "texte": "A child announced: a reply ready to approve and a task for reception."
+        },
+        {
+          "titre": "One inbox for the group",
+          "texte": "Emails from both hotels gathered in one inbox."
+        },
+        {
+          "titre": "Shared partners",
+          "texte": "One hotel’s partners also sold by the group’s other hotel."
+        },
+        {
+          "titre": "Staff app",
+          "texte": "Track and manage the hotel staff’s absences, with each person’s schedule and tasks, in their own language, Darija included."
+        },
+        {
+          "titre": "Request routing",
+          "texte": "Every request received on WhatsApp routed to the right department, with its follow-up."
+        },
+        {
+          "titre": "Housekeeping by floor",
+          "texte": "Housekeepers assigned by floor, team sized per room."
+        },
+        {
+          "titre": "Call escalation",
+          "texte": "A card to accept, decline or transfer, showing who took it."
+        },
+        {
+          "titre": "Group marketing",
+          "texte": "Campaign results by property, every morning for management."
+        },
+        {
+          "titre": "Management dashboard",
+          "texte": "Four management tabs and a daily summary."
+        },
+        {
+          "titre": "Reports and exports",
+          "texte": "PDF, Excel and CSV, emailed at the time you choose."
         }
       ]
     },
